@@ -1,4 +1,4 @@
-```markdown
+
 # CO2: DML Commands & Basic SELECT Statements
 
 **Student Name:** Edwin Biju  
