@@ -1,4 +1,3 @@
-Markdown
 
 # CO2 – Activity 02: Updating Existing Records
 
